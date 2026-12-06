@@ -70,3 +70,6 @@ def invert(color):
 
 show("invert orange", invert(orange))
 show("invert teal", invert(teal))
+
+from_ai = [255 - c for c in orange]
+print(invert(orange) == from_ai)
