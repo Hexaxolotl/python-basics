@@ -1,3 +1,11 @@
+
+
+from rich.console import Console
+
+
+console = Console(highlight=False)
+
+
 orange = [255, 165, 0]
 print(orange)
 print(orange[0])
@@ -16,3 +24,7 @@ def brightness(color):
     return total
 print (brightness(orange))
 print(sum(orange))
+
+console.print("orange", style ="rgb(255,165,0)")
+
+console.print ("teal", style = "rgb(0,128,128)")
