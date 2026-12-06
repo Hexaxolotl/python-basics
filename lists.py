@@ -6,7 +6,7 @@ from rich.console import Console
 console = Console(highlight=False)
 
 
-orange = [255, 165, 0]
+orange = (255, 165, 0)
 print(orange)
 print(orange[0])
 print(orange[1])
