@@ -1,8 +1,6 @@
 
 
 from rich.console import Console
-
-
 console = Console(highlight=False)
 
 
@@ -122,3 +120,14 @@ show("posterize teal", posterize(teal))
 show("posterize moss", posterize(moss))
 show("posterize sage", posterize(sage))
 show("posterize forest", posterize(forest))
+
+
+
+
+function dim(color){
+    const dimmed = [];
+    for (const channel of color){
+        dimmed.push(Math.floor(channel/2))
+    }
+    return dimmed;
+}
